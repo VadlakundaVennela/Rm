@@ -1,11 +1,29 @@
 import { Link } from "react-router-dom";
+import { useDispatch, useSelector } from "react-redux";
+import { addFavorite, removeFavorite } from "../features/favoriteSlice";
 
 function MenuCard({ item }) {
+  const dispatch = useDispatch();
+
+  const favorites = useSelector(
+    (state) => state.favorites?.items || []
+  );
+
   if (!item) {
     return null;
   }
 
-  const placeholderImage = "/images/food-placeholder.jpg";
+  const isFavorite = favorites.some(
+    (favorite) => String(favorite.id) === String(item.id)
+  );
+
+  const handleFavorite = () => {
+    if (isFavorite) {
+      dispatch(removeFavorite(item.id));
+    } else {
+      dispatch(addFavorite(item));
+    }
+  };
 
   return (
     <div className="menu-card">
@@ -13,22 +31,26 @@ function MenuCard({ item }) {
       {/* IMAGE */}
       <div className="menu-image-container">
         <img
-          src={item.image || placeholderImage}
+          src={item.image || "/images/food-placeholder.jpg"}
           alt={item.name || "Menu item"}
           className="menu-card-image"
           onError={(e) => {
-            e.currentTarget.onerror = null;
-            e.currentTarget.src = placeholderImage;
+            e.currentTarget.src = "/images/food-placeholder.jpg";
           }}
         />
 
         {/* FAVORITE BUTTON */}
         <button
           type="button"
-          className="favorite-btn"
-          title="Add to favorites"
+          className={`favorite-btn ${isFavorite ? "active" : ""}`}
+          title={
+            isFavorite
+              ? "Remove from favorites"
+              : "Add to favorites"
+          }
+          onClick={handleFavorite}
         >
-          ♡
+          {isFavorite ? "♥" : "♡"}
         </button>
       </div>
 
@@ -50,57 +72,39 @@ function MenuCard({ item }) {
           {item.description || "Delicious food item."}
         </p>
 
-        {/* INFORMATION */}
+        {/* EXTRA INFORMATION */}
         <div className="menu-card-info">
 
-          {/* RATING */}
-          {item.rating !== undefined && (
+          {item.rating && (
             <span>
               ⭐ {item.rating}
             </span>
           )}
 
-          {/* PREPARATION TIME */}
           {item.prepTime && (
             <span>
               ⏱ {item.prepTime}
             </span>
           )}
 
-          {/* FOOD TYPE */}
           {item.type && (
             <span>
               🍴 {item.type}
             </span>
           )}
 
-          {/* SERVING */}
-          {item.serving && (
-            <span>
-              👥 {item.serving}
-            </span>
-          )}
-
         </div>
-
-        {/* SPICE LEVEL */}
-        {item.spiceLevel && (
-          <div className="menu-spice">
-            🌶️ Spice: {item.spiceLevel}
-          </div>
-        )}
 
         {/* PRICE */}
         <div className="menu-card-bottom">
           <span className="menu-price">
-            ₹{item.price ?? 0}
+            ₹{item.price || 0}
           </span>
         </div>
 
         {/* BUTTONS */}
         <div className="menu-card-actions">
 
-          {/* VIEW DETAILS */}
           <Link
             to={`/menu/${item.id}`}
             className="view-btn"
@@ -108,7 +112,6 @@ function MenuCard({ item }) {
             View Details
           </Link>
 
-          {/* EDIT */}
           <Link
             to={`/edit/${item.id}`}
             className="edit-btn"

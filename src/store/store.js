@@ -3,8 +3,8 @@ import favoriteReducer from "../features/favoriteSlice";
 
 const store = configureStore({
   reducer: {
-    favorites: favoriteReducer,
-  },
+    favorites: favoriteReducer
+  }
 });
 
 export default store;

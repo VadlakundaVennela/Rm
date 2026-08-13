@@ -1,11 +1,12 @@
 import { createSlice } from "@reduxjs/toolkit";
 
 const initialState = {
-  items: [],
+  items: []
 };
 
 const favoriteSlice = createSlice({
   name: "favorites",
+
   initialState,
 
   reducers: {
@@ -27,14 +28,14 @@ const favoriteSlice = createSlice({
 
     clearFavorites: (state) => {
       state.items = [];
-    },
-  },
+    }
+  }
 });
 
 export const {
   addFavorite,
   removeFavorite,
-  clearFavorites,
+  clearFavorites
 } = favoriteSlice.actions;
 
 export default favoriteSlice.reducer;
