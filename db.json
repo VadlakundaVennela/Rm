@@ -25,21 +25,21 @@
       "id": "1",
       "name": "Spicy Village",
       "location": "Hyderabad",
-      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
       "description": "Authentic Indian cuisine with delicious traditional flavors."
     },
     {
       "id": "2",
       "name": "Italian Delight",
       "location": "Hyderabad",
-      "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9",
+      "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1200&q=80",
       "description": "Fresh and delicious Italian dishes prepared with quality ingredients."
     },
     {
       "id": "3",
       "name": "BBQ Nation",
       "location": "Hyderabad",
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80",
       "description": "Enjoy delicious grilled and BBQ dishes with family and friends."
     }
   ],
@@ -50,7 +50,7 @@
       "name": "Masala Dosa",
       "category": "Main Course",
       "price": 120,
-      "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976",
+      "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=800&q=80",
       "description": "Crispy South Indian dosa served with chutney and sambar.",
       "rating": 4.8,
       "calories": 320,
@@ -67,12 +67,13 @@
         "Spices"
       ]
     },
+
     {
       "id": "2",
       "name": "Idli Sambar",
       "category": "Main Course",
       "price": 80,
-      "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc",
+      "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=800&q=80",
       "description": "Soft steamed idlis served with hot sambar and coconut chutney.",
       "rating": 4.7,
       "calories": 250,
@@ -89,12 +90,13 @@
         "Spices"
       ]
     },
+
     {
       "id": "3",
       "name": "Paneer Butter Masala",
       "category": "Main Course",
       "price": 220,
-      "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7",
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80",
       "description": "Soft paneer cooked in a rich and creamy tomato gravy.",
       "rating": 4.9,
       "calories": 450,
@@ -111,35 +113,36 @@
         "Garam Masala"
       ]
     },
-    {
-      "id": "4",
-      "name": "Chicken Biryani",
-      "category": "Main Course",
-      "price": 280,
-      "image": "https://images.unsplash.com/photo-1563379091339-03246963d96c",
-      "description": "Fragrant Hyderabadi chicken biryani prepared with aromatic spices.",
-      "rating": 4.9,
-      "calories": 620,
-      "prepTime": "40 minutes",
-      "serving": "1 person",
-      "spiceLevel": "Spicy",
-      "type": "Non-Vegetarian",
-      "ingredients": [
-        "Basmati Rice",
-        "Chicken",
-        "Onion",
-        "Yogurt",
-        "Mint",
-        "Saffron",
-        "Biryani Spices"
-      ]
-    },
+  {
+  "id": "4",
+  "name": "Chicken Biryani",
+  "category": "Main Course",
+  "price": 280,
+  "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80",
+  "description": "Fragrant Hyderabadi chicken biryani prepared with aromatic spices.",
+  "rating": 4.9,
+  "calories": 620,
+  "prepTime": "40 minutes",
+  "serving": "1 person",
+  "spiceLevel": "Spicy",
+  "type": "Non-Vegetarian",
+  "ingredients": [
+    "Basmati Rice",
+    "Chicken",
+    "Onion",
+    "Yogurt",
+    "Mint",
+    "Saffron",
+    "Biryani Spices"
+  ]
+},
+
     {
       "id": "5",
       "name": "Veg Biryani",
       "category": "Main Course",
       "price": 200,
-      "image": "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91",
+     "image": "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=800&q=80",
       "description": "Flavorful vegetable biryani with aromatic spices and fresh vegetables.",
       "rating": 4.6,
       "calories": 480,
@@ -157,12 +160,13 @@
         "Biryani Spices"
       ]
     },
+
     {
       "id": "6",
       "name": "Margherita Pizza",
       "category": "Italian",
       "price": 250,
-      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002",
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
       "description": "Classic Italian pizza topped with tomato sauce, mozzarella and basil.",
       "rating": 4.7,
       "calories": 520,
@@ -178,12 +182,13 @@
         "Olive Oil"
       ]
     },
+
     {
       "id": "7",
       "name": "White Sauce Pasta",
       "category": "Italian",
       "price": 220,
-      "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a",
+      "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=800&q=80",
       "description": "Creamy pasta prepared with white sauce, vegetables and herbs.",
       "rating": 4.5,
       "calories": 560,
@@ -201,12 +206,13 @@
         "Black Pepper"
       ]
     },
+
     {
       "id": "8",
       "name": "Chicken BBQ",
       "category": "BBQ",
       "price": 350,
-      "image": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd",
+      "image": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=800&q=80",
       "description": "Juicy grilled chicken prepared with smoky BBQ seasoning.",
       "rating": 4.8,
       "calories": 580,
@@ -223,12 +229,13 @@
         "Herbs"
       ]
     },
+
     {
       "id": "9",
       "name": "Tandoori Chicken",
       "category": "BBQ",
       "price": 320,
-      "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0",
+      "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80",
       "description": "Tender chicken marinated in yogurt and spices and grilled in a tandoor.",
       "rating": 4.8,
       "calories": 490,
@@ -245,33 +252,33 @@
         "Garam Masala"
       ]
     },
-    {
-      "id": "10",
-      "name": "Gulab Jamun",
-      "category": "Dessert",
-      "price": 100,
-      "image": "https://images.unsplash.com/photo-1666190092159-1f1f7c6e5c12",
-      "description": "Soft and sweet milk-solid dumplings soaked in fragrant sugar syrup.",
-      "rating": 4.7,
-      "calories": 280,
-      "prepTime": "10 minutes",
-      "serving": "2 pieces",
-      "spiceLevel": "None",
-      "type": "Vegetarian",
-      "ingredients": [
-        "Milk Powder",
-        "Flour",
-        "Sugar",
-        "Cardamom",
-        "Ghee"
-      ]
-    },
+  {
+  "id": "10",
+  "name": "Gulab Jamun",
+  "category": "Dessert",
+  "price": 100,
+  "image": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Gulab_jamun_sweet.jpg",
+  "description": "Soft and sweet milk-solid dumplings soaked in fragrant sugar syrup.",
+  "rating": 4.7,
+  "calories": 280,
+  "prepTime": "10 minutes",
+  "serving": "2 pieces",
+  "spiceLevel": "None",
+  "type": "Vegetarian",
+  "ingredients": [
+    "Milk Powder",
+    "Flour",
+    "Sugar",
+    "Cardamom",
+    "Ghee"
+  ]
+},
     {
       "id": "11",
       "name": "Chocolate Brownie",
       "category": "Dessert",
       "price": 150,
-      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c",
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80",
       "description": "Rich and soft chocolate brownie served as a delicious dessert.",
       "rating": 4.6,
       "calories": 350,
@@ -288,12 +295,13 @@
         "Egg"
       ]
     },
+
     {
       "id": "12",
       "name": "Fresh Lime Soda",
       "category": "Beverages",
       "price": 70,
-      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd",
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80",
       "description": "Refreshing lime soda prepared with fresh lime and chilled soda.",
       "rating": 4.5,
       "calories": 90,
